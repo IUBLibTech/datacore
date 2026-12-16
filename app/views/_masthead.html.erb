@@ -1,7 +1,8 @@
-<% if t('hyrax.announcement.show') %>
+<% if (Settings.announcement.start_date.present? && Settings.announcement.start_date <= Time.now) &&
+      (Settings.announcement.end_date.nil? || Settings.announcement.end_date >= Time.now) %>
   <header class="holiday-banner" role="banner">
     <div class="container">
-      <strong><%= t('hyrax.announcement.banner') %></strong>
+      <strong><%= Settings.announcement.text || t('hyrax.announcement.banner') %></strong>
     </div>
   </header>
 <% end %>

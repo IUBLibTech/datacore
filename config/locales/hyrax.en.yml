@@ -164,8 +164,7 @@ en:
         tab_label: Featured
         title: Featured
     announcement:
-      show: false
-      banner: "DataCORE has reduced staffing during the holidays.  Responses will be delayed through January 5."
+      banner: "DataCORE has reduced staffing during the holidays.  Responses will be delayed."
     embargoes:
       list_active_embargoes:
         missing: There are no active embargoes in effect at this time.
