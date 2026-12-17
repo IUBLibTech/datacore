@@ -112,6 +112,11 @@ ingest:
     fedora: 5368709120 # 5.gigabytes
     ingest: 107374182400 # 100.gigabytes
 
+announcement:
+  start_date: ~ # nil, unless date or datetime provided, e.g. 2026-12-19T00:00:00Z
+  end_date: ~ # nil, unless date or datetime provided, e.g. 2027-01-04T00:00:00Z
+  text: ~ # nil, unless string provided
+
 archive_api:
   disabled: false # used to force-disable archive server interactions, when the server is known down
   use_recaptcha: false
